@@ -1,5 +1,9 @@
 # LaundryTrack
 
+**Quick review:** [download the Android APK and checksums](https://github.com/samiksha-jangid27/LaundryTrack/releases/tag/v1.0.1). Review the pickup → garment labels → packing reconciliation → delivery acknowledgement flow below. The release is a specific snapshot; consult its notes before comparing it to `main`.
+
+For development validation, follow the disposable-test-database setup in **Checks**, then run `npm ci`, `npm run check` and `npm run frontend:doctor`. Bundle export does not establish physical-camera reliability; verify QR decoding on the intended phone.
+
 A mobile laundry service management app built with **React Native, Expo and JavaScript**, backed by **Express, Prisma ORM and PostgreSQL**.
 
 Customers can book doorstep pickup for individual garments, see the complete price before confirming, and track the order through delivery. Staff count and label every garment, verify packing, and record the customer's return acknowledgement.
